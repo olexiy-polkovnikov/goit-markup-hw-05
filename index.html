@@ -575,31 +575,31 @@
           </ul>
         </div>
         <div class="footer-subcribe">
+          <p class="footer-subscribe-title">Subscribe</p>
           <form class="footer-form">
-            <label class="footer-form-label" for="footer_form_email"
-              >Subscribe</label
-            >
+            <label class="footer-form-label" for="footer_form_email"></label>
             <div class="footer-form-container">
               <input
                 class="footer-form-input"
                 type="email"
+                name="footer_form_email"
                 id="footer_form_email"
                 placeholder="E-mail"
               />
               <button class="btn hero-btn footer-form-btn" type="submit">
-                <div class="footer-form-btn-wrapper">
-                  <p class="footer-form-btn-text">Subscribe</p>
+                <span class="footer-form-btn-wrapper">
+                  Subscribe
                   <svg class="footer-form-btn-icon" width="24" height="24">
                     <use href="./images/icons.svg#send"></use>
                   </svg>
-                </div>
+                </span>
               </button>
             </div>
           </form>
         </div>
       </div>
     </footer>
-    <div class="backdrop">
+    <div class="backdrop is-open" id="modal">
       <div class="modal">
         <button class="modal-btn" type="button" aria-label="close modal button">
           <svg class="modal-btn-icon" width="8" height="8">
@@ -657,7 +657,7 @@
                   <use href="./images/icons.svg#check-mark"></use>
                 </svg>
               </span>
-              <div class="modal-form-policy-wrapper">
+              <span class="modal-form-policy-wrapper">
                 I accept the terms and conditions of the
                 <a
                   class="modal-form-link"
@@ -669,7 +669,7 @@
                     >Privacy Policy</span
                   ></a
                 >
-              </div>
+              </span>
             </label>
           </div>
           <button class="btn hero-btn modal-form-btn" type="submit">

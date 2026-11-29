@@ -74,6 +74,17 @@
   color: #f4f4fd;
 }
 
+.footer-subcribe {
+  margin-left: auto
+}
+
+.footer-subscribe-title {
+  font-weight: 500;
+  color: #fff;
+  margin-bottom: 16px;
+
+}
+
 .footer-form-btn {
   max-width: 165px;
   border-radius: 4px;
@@ -98,22 +109,15 @@
 .footer-form-btn-wrapper {
   display: flex;
   gap: 16px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: #fff;
   align-items: center;
   justify-content: center;
 }
 
-.footer-form-btn-text {
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  color: #fff;
-}
 
-.footer-form-label {
-  display: block;
-  font-weight: 500;
-  color: #fff;
-  margin-bottom: 16px;
-}
+.footer-form-label {}
 
 .footer-form-input {
   border: 1px solid #fff;
