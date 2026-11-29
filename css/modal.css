@@ -83,7 +83,8 @@
     transition-property: color;
 }
 
-.modal-btn:hover .modal-btn-icon {
+.modal-btn:hover .modal-btn-icon,
+.modal-btn:focus .modal-btn-icon {
     color: #fff;
 }
 
